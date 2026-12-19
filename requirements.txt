@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.8
+pandas==2.2.3
+umap-learn==0.5.11
+mdance==0.5.0
